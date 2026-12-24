@@ -21,14 +21,14 @@
       "etf_research_conclusion": null,
       "etf_last_researched": null,
       "price": 37271.13,
-      "prev": 39520.69,
-      "change": -2249.56,
-      "pct": -5.69,
+      "prev": 38667.49,
+      "change": -1396.36,
+      "pct": -3.61,
       "w52_high": 49968.92,
       "w52_low": 28280.59,
-      "ma20": 38962.88,
-      "bias": -4.34,
-      "rsi": 35.3,
+      "ma20": 38986.48,
+      "bias": -4.4,
+      "rsi": 31.2,
       "stale": false
     },
     "2330.TW": {
@@ -445,5 +445,5 @@
       "stale": false
     }
   },
-  "updated": "2026-12-23T20:37:18.726860+08:00"
+  "updated": "2026-12-24T09:00:37.577990+08:00"
 }
