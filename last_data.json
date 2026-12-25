@@ -20,9 +20,9 @@
       "div_history": null,
       "etf_research_conclusion": null,
       "etf_last_researched": null,
-      "price": 38040.02,
+      "price": 38040.0,
       "prev": 37271.13,
-      "change": 768.89,
+      "change": 768.87,
       "pct": 2.06,
       "w52_high": 49968.92,
       "w52_low": 28404.34,
@@ -445,5 +445,5 @@
       "stale": false
     }
   },
-  "updated": "2026-12-25T12:00:37.024691+08:00"
+  "updated": "2026-12-25T12:15:28.544978+08:00"
 }
